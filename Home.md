@@ -35,3 +35,6 @@ module.exports = {
 }
 ``` 
 具体可参考 [link](https://babeljs.io/docs/usage/polyfill/)
+
+## 富文本tinymce须知
+改项目目前使用的富文本tinymce目前没有使用import方式加载，使用script方式引入。如需不要可在index.html页面移除tinymce的引入，并删除static目录下tinymce整个文件夹。
