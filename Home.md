@@ -56,7 +56,7 @@ module.exports = {
 ## 资源路径相关问题
 该项目目前使用的是history的路由模式，当部署到服务器上时，请自行根据自己需求调整。
 目录 config/index.js
-[相关问的](https://github.com/vuejs-templates/webpack/blob/dd62a5aaf52912bfc737976ee845a6b3f28ffbe2/docs/static.md)
+[相关问题](https://github.com/vuejs-templates/webpack/blob/dd62a5aaf52912bfc737976ee845a6b3f28ffbe2/docs/static.md)
 
 ## 富文本tinymce须知
 改项目目前使用的富文本tinymce目前没有使用import方式加载，使用script方式引入。如需不要可在index.html页面移除tinymce的引入，并删除static目录下tinymce整个文件夹。
