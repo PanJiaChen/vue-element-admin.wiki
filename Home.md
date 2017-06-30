@@ -58,6 +58,9 @@ module.exports = {
 目录 config/index.js
 [相关问题](https://github.com/vuejs-templates/webpack/blob/dd62a5aaf52912bfc737976ee845a6b3f28ffbe2/docs/static.md)
 
+## vue中使用第三方库
+在诸多 Vue.js 应用中, Lodash, Moment, Axios, Async等都是一些非常有用的 JavaScript 库. 但随着项目越来越复杂, 可能会采取组件化和模块化的方式来组织代码, 还可能要使应用支持不同环境下的服务端渲染. 除非你找到了一个简单而又健壮的方式来引入这些库供不同的组件和模块使用, 不然, 这些第三方库的管理会给你带来一些麻烦.详情见该[blog](https://github.com/dwqs/blog/issues/51)
+
 ## 富文本tinymce须知
 改项目目前使用的富文本tinymce目前没有使用import方式加载，使用script方式引入。如需不要可在index.html页面移除tinymce的引入，并删除static目录下tinymce整个文件夹。
 
