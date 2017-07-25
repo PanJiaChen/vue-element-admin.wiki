@@ -10,6 +10,7 @@
 
 ![iconfont](https://github.com/PanJiaChen/vue-element-admin/blob/master/documentImg/iconfont.png)
 如需要增加或者更改，请自行将src/assets/下的iconfont文件替换为自己的图标
+[详细教程](https://segmentfault.com/a/1190000010043013#articleHeader4)
 
 ## windows运行须知
 1.windows环境下node-sass下载安装不成功问题 
