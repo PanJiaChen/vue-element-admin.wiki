@@ -70,3 +70,4 @@ module.exports = {
 
 ## vendor过大问题
 建议使用gzip，使用之后体积会只有原先1/3左右。还可以使用懒加载或者Code Splitting 建议参考[这篇文章](https://zhuanlan.zhihu.com/p/26710831)。打出来的 app.js 过大，查看一下是不是Uglify配置不正确或者sourceMap没弄对。
+优化相关请看该[文章](https://zhuanlan.zhihu.com/p/27710902)
