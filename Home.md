@@ -57,6 +57,7 @@ module.exports = {
 
 ## background url()问题
 https://github.com/vuejs/vue-loader/issues/481
+
 https://github.com/vuejs/vue-cli/issues/112
 
 ## 资源路径相关问题
