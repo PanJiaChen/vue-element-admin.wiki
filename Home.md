@@ -55,6 +55,10 @@ module.exports = {
 或者更简单暴力 [polyfill.io](https://cdn.polyfill.io/v2/docs/) 使用它给的一个cdn地址，引入这段js之后它会自动判断游览器，加载缺少的那部分polyfill,但国内速度肯能不行，大家可以自己搭 cdn。
 [更多相关内容](https://segmentfault.com/a/1190000010106158)
 
+## background url()问题
+https://github.com/vuejs/vue-loader/issues/481
+https://github.com/vuejs/vue-cli/issues/112
+
 ## 资源路径相关问题
 该项目目前使用的是history的路由模式，当部署到服务器上时，请自行根据自己需求调整。
 目录 config/index.js
