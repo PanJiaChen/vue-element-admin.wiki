@@ -5,6 +5,10 @@
 * [手摸手，带你用vue撸后台 系列四(vueAdmin 一个极简的后台基础模板)](https://juejin.im/post/595b4d776fb9a06bbe7dba56)
 * [手摸手，带你封装一个vue component](https://segmentfault.com/a/1190000009090836)
 
+## Donate
+If you find Element useful, you can buy us a cup of coffee 
+![donate](https://panjiachen.github.io/donate/donate.png)
+
 ## iconfont
 本项目中的图标用的是阿里的iconfont， 但它暂时还不支持将自己的项目对外公开，所以只能先用图片的形式展现。
 
