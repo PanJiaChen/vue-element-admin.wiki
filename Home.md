@@ -6,7 +6,7 @@
 * [手摸手，带你封装一个vue component](https://segmentfault.com/a/1190000009090836)
 
 ## Donate
-If you find Element useful, you can buy us a cup of coffee 
+If you find this project useful, you can buy me a cup of coffee 
 ![donate](https://panjiachen.github.io/donate/donate.png)
 
 ## iconfont
