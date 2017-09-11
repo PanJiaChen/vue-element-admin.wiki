@@ -7,7 +7,10 @@
 
 ## Donate
 If you find this project useful, you can buy me a cup of coffee 
-![donate](https://panjiachen.github.io/donate/donate.png)
+![donate](https://panjiachen.github.io/donate/donation.png)
+
+## 个人圈子
+[前端圈](https://jianshiapp.com/circles/1209)
 
 ## iconfont
 本项目中的图标用的是阿里的iconfont， 但它暂时还不支持将自己的项目对外公开，所以只能先用图片的形式展现。
