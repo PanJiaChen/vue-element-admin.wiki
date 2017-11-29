@@ -12,12 +12,8 @@ If you find this project useful, you can buy me a cup of coffee
 ## 个人圈子
 [前端圈](https://jianshiapp.com/circles/1209)
 
-## iconfont
-本项目中的图标用的是阿里的iconfont， 但它暂时还不支持将自己的项目对外公开，所以只能先用图片的形式展现。
-
-![iconfont](http://panjiachen.github.io/images/icon.png)
-如需要增加或者更改，请自行将src/assets/下的iconfont文件替换为自己的图标
-[详细教程](https://segmentfault.com/a/1190000010043013#articleHeader4)
+## 详细使用文档
+wiki只列出了几个常见问题，更多信息请参考 [使用文档](https://panjiachen.github.io/vue-element-admin-site/#/)
 
 ## windows运行须知
 1.windows环境下node-sass下载安装不成功问题 
