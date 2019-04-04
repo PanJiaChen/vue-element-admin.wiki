@@ -82,3 +82,6 @@ https://github.com/vuejs/vue-cli/issues/112
 
 ## 将项目打包后发布到apache的www下的vue子目录
 见[文档](https://panjiachen.github.io/vue-element-admin-site/#/deploy?id=apache)
+
+## Webstorm IDEA cannot support webpack alias
+https://github.com/umijs/umi/issues/1109
